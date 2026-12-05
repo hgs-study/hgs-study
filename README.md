@@ -15,7 +15,7 @@
 
 **Contributed**
 
- + [Open Maus Bot] - [Show starred models at the top of the chat model picker](https://github.com/milind-soni/OpenMausBot/pull/8461)
+ + [OpenMausBot - Show starred models at the top of the chat model picker](https://github.com/milind-soni/OpenMausBot/pull/8461)
  + [Spring AI - Add OpenAI TTS Voice](https://github.com/spring-projects/spring-ai/pull/2065)
  + [Spring AI - Add "embeddingModel" field external injection](https://github.com/spring-projects-experimental/spring-ai/pull/13)
  + [Redisson - Added testing redis binary path for Mac OS](https://github.com/redisson/redisson/pull/4655)
